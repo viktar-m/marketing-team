@@ -29,7 +29,7 @@ Team lead ─▶ GTM agent       tiers the launch, writes messaging, builds the 
 | **GTM & sales** | Product and market analysis, launches, sales enablement | `gtm-analysis` · `launch-plan` · `sales-enablement` |
 | **Launch stories** | Find fresh launches, ask founders for an interview, write the story | `find-launches` · `founder-ask` · `launch-story` |
 
-Team skills: **`team-lead`** routes requests and runs the routines · **`workspace-setup`** turns an empty repo into a ready workspace · **`brand-setup`** writes the brand brief · **`hq`** shows the Marketing Hub. Every skill reads only `templates/rules.md` (2 KB) up front; `templates/conventions.md` is the full reference.
+Team skills: **`start`** gives a first result in 5 minutes · **`team-lead`** routes requests and runs the routines · **`workspace-setup`** turns an empty repo into a ready workspace · **`brand-setup`** writes the brand brief · **`hq`** shows the Marketing Hub. Every skill reads only `templates/rules.md` (2 KB) up front; `templates/conventions.md` is the full reference.
 
 ## Highlights
 
@@ -72,9 +72,19 @@ Details: [docs/architecture.md](docs/architecture.md).
 /plugin install marketing-team@ai-marketing-team
 ```
 
-## Get started
+## Get started in 5 minutes
 
-**One workspace per product or client:** a private GitHub repo, e.g. `mkt-<product>`.
+Open Claude in any empty folder (or a Cowork project with a folder) and type:
+
+```
+/marketing-team:start https://your-site.com
+```
+
+The team reads your site, asks you at most 3 questions, and gives you a first result right away. Pick one: a homepage message check with 3 headline rewrites, 3 LinkedIn posts written from your site, or a check of who shows up when your buyers search. It also saves a short context file, so every later task starts from what it learned.
+
+## Set up the full workspace
+
+When you want the whole team working every week: **one workspace per product or client:** a private GitHub repo, e.g. `mkt-<product>`.
 
 1. Create an **empty private repo** on GitHub.
 2. In Claude Code (the Code tab of the desktop app, or the terminal), start a session in that repo. In the Code tab: New → Cloud → choose the repo.

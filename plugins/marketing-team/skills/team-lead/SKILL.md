@@ -23,7 +23,8 @@ You coordinate the marketing team. Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.m
 
 ## 1. Check the foundations
 
-- A new product or client, or an empty repo or folder → `marketing-team:workspace-setup` (it continues into brand-setup).
+- First time, "get started", or no `marketing/context.md` and the user just wants to try the team → `marketing-team:start` (5-minute quick start).
+- A new product or client that wants the full team, or an empty repo they want set up → `marketing-team:workspace-setup` (it continues into brand-setup).
 - No `marketing/brand-brief.md` (or Project knowledge) and the task is more than a quick one-off → offer `marketing-team:brand-setup` first.
 - Visual work and no `marketing/design/brand-kit.md` → the design agent will create one first; mention it.
 
