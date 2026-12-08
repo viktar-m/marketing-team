@@ -67,7 +67,7 @@ Here's your <quick win> → <link to the file>
 <the 3 to 5 most useful lines from it>
 
 I saved what I learned about <product> so the team starts from it next time.
-Next? <one of: try another quick win · set up the full workspace (`workspace-setup`) · plan a week of posts>
+Next? <one of: try another quick win · set up the full workspace (`setup`) · plan a week of posts>
 ```
 
 Add one line to `marketing/log.md`. Don't rebuild the Hub, don't create briefs, and don't mention file names other than the one link.

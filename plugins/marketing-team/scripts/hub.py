@@ -38,10 +38,12 @@ AREAS = [  # key, label, description — one area per agent
     ("gtm", "GTM & sales", "Launches, battlecards, one-pagers"),
 ]
 STAGES = [("todo", "To do"), ("in-progress", "In progress"), ("needs-you", "Needs you"), ("done", "Done")]
-AGENTS = {"strategist": "Strategist", "seo-agent": "SEO & AI visibility", "web-content-agent": "Web content",
+AGENTS = {"strategist": "Strategist", "seo-agent": "SEO & AI visibility", "writer": "Writer", "designer": "Designer",
+          "setup": "Setup", "start": "Quick start", "web-content-agent": "Web content",
           "social-agent": "Social & video", "design-agent": "Design", "ads-agent": "Ads", "gtm-agent": "GTM & sales",
           "brand-setup": "Setup", "team-lead": "Team lead", "user": "You"}
-AGENT_AREA = {"strategist": "strategy", "brand-setup": "strategy", "seo-agent": "seo", "web-content-agent": "content",
+AGENT_AREA = {"strategist": "strategy", "brand-setup": "strategy", "setup": "strategy", "start": "strategy",
+              "seo-agent": "seo", "writer": "content", "designer": "design", "web-content-agent": "content",
               "social-agent": "social", "design-agent": "design", "ads-agent": "ads", "gtm-agent": "gtm"}
 FOLDER_AREA = {"web": "content", "content": "content", "social": "social", "video": "social", "calendar": "social",
                "design": "design", "ads": "ads", "sales": "gtm", "launches": "gtm", "campaigns": "strategy",

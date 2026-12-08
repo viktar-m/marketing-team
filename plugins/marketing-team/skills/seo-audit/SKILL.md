@@ -66,4 +66,4 @@ Every file you save starts with the header from the conventions (§3: title, typ
    - Quick wins the user can do in minutes (titles, meta descriptions, alt text) written out in full, ready to paste
    - What couldn't be checked and why
 2. **Dashboard** `marketing/dashboards/seo-audit.html` per `${CLAUDE_PLUGIN_ROOT}/templates/dashboards.md`: health score tiles, issues by impact, clicks and position trends if data is connected, and the action list.
-3. **Proposed actions** — offer to queue them as briefs `to: web-content-agent` (only after the user agrees) for fixes that need writing — a refresh, a new section, a new page — using `${CLAUDE_PLUGIN_ROOT}/templates/brief.md`. At most 5 per run, highest priority first.
+3. **Proposed actions** — offer to queue them as briefs `to: writer` (only after the user agrees) for fixes that need writing — a refresh, a new section, a new page — using `${CLAUDE_PLUGIN_ROOT}/templates/brief.md`. At most 5 per run, highest priority first.

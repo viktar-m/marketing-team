@@ -5,7 +5,7 @@ description: 'Design on-brand marketing graphics and export them as PNG in every
 
 # Graphic
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md`, `marketing/context.md`, `marketing/design/brand-kit.md` (run `brand-kit` first if it's missing) and the brief.
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md`, `marketing/context.md`, `marketing/design/brand-kit.md` (run `graphic` (brand kit mode) first if it's missing) and the brief.
 
 ## Where to make it
 
@@ -13,7 +13,7 @@ Two ways; pick one per request, don't do both unless asked.
 
 **Claude Design canvas (preferred when available).** If the session's Artifact tool lists a **Design** type, make the graphics there: the user gets editable artboards they can tweak, comment on and export (PNG, PDF) themselves.
 - One canvas per set: a campaign, a launch, a week of posts. One artboard per graphic and size, laid out in rows by size. Title the canvas after the set ("Spring promo — ads and social").
-- Use the brand's **Design System**: its link is in `marketing/design/brand-kit.md` (and `marketing/artifacts.md`). Name it to the Design type as the system to use. If there's none yet, run `brand-kit` first, or build from `brand-kit.md` and say so.
+- Use the brand's **Design System**: its link is in `marketing/design/brand-kit.md` (and `marketing/artifacts.md`). Name it to the Design type as the system to use. If there's none yet, run `graphic` (brand kit mode) first, or build from `brand-kit.md` and say so.
 - A canvas for this campaign already exists (check `marketing/artifacts.md`)? Add artboards to it instead of creating a new one.
 - Follow the instructions the Design type returns when you create the canvas; the sizes table and the rules below still apply.
 - Record the canvas in `marketing/artifacts.md` and put its link in the brief's `output:`.

@@ -10,7 +10,7 @@ Read as little as the task needs. The short rules in `templates/rules.md` are wh
 2. **The last 30 lines of `marketing/log.md`** — what happened recently.
 3. **Only the files the task needs** — the brief you were handed, the file you're editing, one strategy file.
 
-`marketing/brand-brief.md`, `marketing/strategy/*.md` and `marketing/index.md` are reference files: search them or open one section; don't read them whole on every task. If your work would break a strategy rule, say so instead of quietly deviating. No `context.md`? Write it from the brand brief once (`brand-setup`, "Write the context file"). Never hard-code brand facts into skills or agents.
+`marketing/brand-brief.md`, `marketing/strategy/*.md` and `marketing/index.md` are reference files: search them or open one section; don't read them whole on every task. If your work would break a strategy rule, say so instead of quietly deviating. No `context.md`? Write it from the brand brief once (`setup`, "Write the context file"). Never hard-code brand facts into skills or agents.
 
 ## 2. Workspace layout
 
@@ -48,8 +48,8 @@ Every deliverable is **one Markdown file** with this header, then the content, t
 ```
 ---
 title: Homepage refresh
-type: page-refresh      # blog · page · page-refresh · social · calendar · video · graphic · ad · ad-review · sales · launch · campaign · research · strategy · review
-agent: web-content-agent
+type: page      # blog · page · page · social · calendar · video · graphic · ad · ad-review · sales · launch · campaign · research · strategy · review
+agent: writer
 status: draft           # draft · needs-review · approved · published
 goal: site-sells-the-fractional-offer   # optional: the goal this serves (a heading in goals.md, as a slug)
 date: 2026-11-06
@@ -124,7 +124,7 @@ Next? <one suggested follow-up as a yes/no question>   (optional)
 
 At the end of a task, append one line to `marketing/log.md` (`date | type | title | file | next: …`). In a git workspace: `git pull` before starting; commit (`<skill>: <title>`) and push at the end.
 
-Rebuild the Hub **once at the end of a routine**, or when the user asks to see it (`marketing-team:hq`), not after every task:
+Rebuild the Hub **once at the end of a routine**, or when the user asks to see it (`marketing-team:status`), not after every task:
 
 ```
 python3 ${CLAUDE_PLUGIN_ROOT}/scripts/hub.py --workspace marketing

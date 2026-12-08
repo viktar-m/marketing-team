@@ -55,7 +55,7 @@ Run the self-review checklist in the analysis standards. In particular, delete o
 
 ## Step 6 — Hand-offs (only if asked or in a real workspace)
 
-Messaging (`messaging.md` via `launch-plan` conventions), briefs for web pages, comparison content and partner materials. In a test run, skip briefs.
+Messaging (`messaging.md` via `plan` conventions), briefs for web pages, comparison content and partner materials. In a test run, skip briefs.
 
 ## If you can't write files
 

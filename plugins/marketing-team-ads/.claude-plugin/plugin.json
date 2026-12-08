@@ -1,0 +1,13 @@
+{
+  "name": "marketing-team-ads",
+  "displayName": "AI Marketing Team: Ads add-on",
+  "version": "0.9.0",
+  "description": "Optional paid-ads add-on for the AI Marketing Team: Google, LinkedIn and Meta campaign plans, ad copy and creative, and performance reviews.",
+  "author": {
+    "name": "Viktar"
+  },
+  "license": "MIT",
+  "keywords": ["marketing", "ads", "google-ads", "linkedin-ads", "meta-ads"],
+  "icon": "./.claude-plugin/icon.png",
+  "repository": "https://github.com/viktar-m/marketing-team"
+}

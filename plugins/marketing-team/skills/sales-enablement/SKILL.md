@@ -40,8 +40,8 @@ Research follows `${CLAUDE_PLUGIN_ROOT}/templates/research-standards.md` (primar
 1. Confirm the audience (sales reps, SDRs, partners, support) and the buyer the material targets.
 2. Gather facts from the brief, launch messaging, product docs and competitor research. Mark anything unconfirmed `[VERIFY]`.
 3. Write in plain language a rep can say out loud. Front-load: the first screen of every document should be useful on its own.
-4. For documents that will be printed or shared externally (one-pagers), also produce a designed version: suggest it as a next step for the design-agent (queue a brief only if the user says yes), or produce a PDF if asked.
-5. Check with the strategist's `brand-review` for anything customer-facing.
+4. For documents that will be printed or shared externally (one-pagers), also produce a designed version: suggest it as a next step for the designer (queue a brief only if the user says yes), or produce a PDF if asked.
+5. Check with the strategist's `review` for anything customer-facing.
 
 ## Output
 

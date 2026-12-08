@@ -10,12 +10,12 @@ flowchart TD
     subgraph Decide
       ST[strategist]
       SEO[seo-agent]
-      GTM[gtm-agent]
+      GTM[strategist]
     end
     subgraph Make
-      WEB[web-content-agent]
-      SOC[social-agent]
-      DES[design-agent]
+      WEB[writer]
+      SOC[writer]
+      DES[designer]
       ADS[ads-agent]
     end
 
@@ -24,7 +24,7 @@ flowchart TD
     WEB & SOC & ADS -->|graphic briefs| Q
     Q -->|team lead relays by 'to:'| WEB & SOC & DES & ADS
     WEB & SOC & DES & ADS -->|outputs| O[(content/ · design/ · ads/ · sales/)]
-    O --> R[strategist: brand-review]
+    O --> R[strategist: review]
     T[GitHub Action<br/>ai_visibility.py daily] -->|history.csv| AV[(ai-visibility/)]
     AV --> SEO
     O & Q & AV --> HQ[hub.py → hub.html]
@@ -46,7 +46,7 @@ Subagents can't call each other. Briefs are only for follow-up work the user agr
 
 ## Strategy as rules
 
-Strategy files end in a `## Rules` section of short imperative statements. Agents read the rules for their channel before working. The strategist's `brand-review` checks deliverables against those rules and quotes any rule that a piece breaks.
+Strategy files end in a `## Rules` section of short imperative statements. Agents read the rules for their channel before working. The strategist's `review` checks deliverables against those rules and quotes any rule that a piece breaks.
 
 ## AI visibility pipeline
 

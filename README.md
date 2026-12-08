@@ -20,15 +20,15 @@ Team lead ─▶ GTM agent       tiers the launch, writes messaging, builds the 
 
 | Agent | Owns | Skills |
 |-------|------|--------|
-| **Strategist** | Marketing and channel strategy, campaigns and promos, the rules every agent follows, final review | `strategy` · `campaign-plan` · `brand-review` |
-| **SEO & AI visibility** | What to create or fix, based on search data and how AI engines answer customer questions | `seo-audit` · `keyword-research` · `content-gap` · `ai-visibility` · `internal-linking` |
-| **Web content** | Blog articles, new pages, page refreshes, always with internal linking | `blog-create` · `page-create` · `page-refresh` |
-| **Social & video** | LinkedIn, X and Facebook posts, repurposing, the social calendar, video briefs | `social-post` · `social-repurpose` · `social-calendar` · `video-brief` |
-| **Design** | Brand kit and every graphic: social, blog, pages, ads, launches, promos | `brand-kit` · `graphic` |
-| **Ads** | Google, LinkedIn and Meta campaign plans, ad copy and creative, optimisation | `ad-campaign` · `ad-creative` · `ad-optimization` |
-| **GTM & sales** | Product and market analysis, launches, sales enablement | `gtm-analysis` · `launch-plan` · `sales-enablement` |
+| **Strategist** | Marketing and channel strategy, campaigns and promos, the rules every agent follows, final review | `strategy` · `plan` · `review` |
+| **SEO & AI visibility** | What to create or fix, based on search data and how AI engines answer customer questions | `seo-audit` · `content-opportunities` · `content-opportunities` · `ai-visibility` · `page` |
+| **Web content** | Blog articles, new pages, page refreshes, always with internal linking | `article` · `page` · `page` |
+| **Social & video** | LinkedIn, X and Facebook posts, repurposing, the social calendar, video briefs | `social` · `social` · `social` · `social` |
+| **Design** | Brand kit and every graphic: social, blog, pages, ads, launches, promos | `graphic` (brand kit mode) · `graphic` |
+| **Ads** | Google, LinkedIn and Meta campaign plans, ad copy and creative, optimisation | `ads` · `ads` · `ads` |
+| **GTM & sales** | Product and market analysis, launches, sales enablement | `gtm-analysis` · `plan` · `sales-enablement` |
 
-Team skills: **`start`** gives a first result in 5 minutes · **`team-lead`** routes requests and runs the routines · **`workspace-setup`** turns an empty repo into a ready workspace · **`brand-setup`** writes the brand brief · **`hq`** shows the Marketing Hub. Every skill reads only `templates/rules.md` (2 KB) up front; `templates/conventions.md` is the full reference.
+Team skills: **`start`** gives a first result in 5 minutes · **`team-lead`** routes requests and runs the routines · **`setup`** turns an empty repo into a ready workspace · **`setup`** writes the brand brief · **`status`** shows the Marketing Hub. Every skill reads only `templates/rules.md` (2 KB) up front; `templates/conventions.md` is the full reference.
 
 ## Highlights
 
@@ -121,7 +121,7 @@ marketing/
 
 ## Customise
 
-- New platform: add a guide in `skills/social-post/platforms/` and size rows in the `graphic` skill.
+- New platform: add a guide in `skills/social/platforms/` and size rows in the `graphic` skill.
 - New agent (e.g., email): add `agents/<name>.md` and its skills, a row in `team-lead`, and the agent's name in `templates/brief.md`.
 - Team-wide rules: `templates/conventions.md`. Visual style: `templates/dashboards.md`.
 

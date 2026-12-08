@@ -33,9 +33,9 @@ Two parts work together:
    - Is our own site cited? If not, which of our pages should answer that question and doesn't — or doesn't answer it clearly enough to be quoted?
    - Are any answers wrong about us (pricing, features, positioning)?
 5. **Act.** Propose up to 5 actions, highest impact first, and offer to queue them as briefs (only after the user agrees):
-   - `to: web-content-agent` — pages that directly answer lost questions in quotable form: a clear one-paragraph answer, explicit entity names, comparison tables, FAQs, up-to-date facts, structured data
+   - `to: writer` — pages that directly answer lost questions in quotable form: a clear one-paragraph answer, explicit entity names, comparison tables, FAQs, up-to-date facts, structured data
    - `to: strategist` — earned-media and community opportunities on the most-cited third-party sources (reviews, listings, guest content, community answers)
-   - `to: gtm-agent` or `to: web-content-agent` — corrections where AI answers are wrong (fix the source pages they rely on)
+   - `to: strategist` or `to: writer` — corrections where AI answers are wrong (fix the source pages they rely on)
 
 ## Output
 
