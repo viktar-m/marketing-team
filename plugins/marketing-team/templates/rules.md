@@ -6,7 +6,7 @@ Every skill and agent reads this file, not the full `conventions.md`. Open `conv
 
 1. `marketing/context.md` — who we sell to, the offer, the voice, red lines, current focus. About 3 KB. Always read it.
 2. The last 30 lines of `marketing/log.md` — what the team did recently and what's next (`tail -n 30`).
-3. Only the files this task needs: the brief you were handed, the deliverable you're editing, `contacts.csv` or `pipeline.md` for outreach and stories, one strategy file for strategy work.
+3. Only the files this task needs: the brief you were handed, the deliverable you're editing, one strategy file for strategy work. Add your own state files (for example a contacts list) when your workflow needs them.
 
 `marketing/brand-brief.md` and `marketing/strategy/*.md` are reference files. Don't read them whole. Search them (`grep -n`) or open the one section you need. No `context.md` yet? Read the brand brief once, then write `context.md` from it (see `brand-setup`, "Write the context file") so nobody has to again.
 
@@ -25,7 +25,7 @@ Save one Markdown deliverable with the header (`title`, `type`, `agent`, `status
 Append one line to `marketing/log.md` when you finish:
 
 ```
-2026-12-08 | launch-story | Draft: How Acme launched with two people | web/acme-launch-story.md | next: Viktar reviews
+2026-12-08 | blog | Draft: How to price a B2B pilot | web/pricing-pilots.md | next: user reviews
 ```
 
 ## Facts

@@ -8,7 +8,7 @@ Read as little as the task needs. The short rules in `templates/rules.md` are wh
 
 1. **`marketing/context.md`** — the 3 KB summary of the brand brief and current focus. Always.
 2. **The last 30 lines of `marketing/log.md`** — what happened recently.
-3. **Only the files the task needs** — the brief you were handed, the file you're editing, one strategy file, `contacts.csv` or `pipeline.md`.
+3. **Only the files the task needs** — the brief you were handed, the file you're editing, one strategy file.
 
 `marketing/brand-brief.md`, `marketing/strategy/*.md` and `marketing/index.md` are reference files: search them or open one section; don't read them whole on every task. If your work would break a strategy rule, say so instead of quietly deviating. No `context.md`? Write it from the brand brief once (`brand-setup`, "Write the context file"). Never hard-code brand facts into skills or agents.
 
@@ -22,8 +22,6 @@ marketing/
 ├── index.md            ← list of all work (generated; don't edit)
 ├── context.md          ← 3 KB summary every skill reads first
 ├── log.md              ← one line per finished task (append only)
-├── contacts.csv        ← everyone contacted: channel, date, status, next follow-up
-├── pipeline.md         ← story candidates and their stage
 ├── brand-brief.md      ← full reference
 ├── goals.md            ← the goals every task works towards (one `## heading` per goal, with `By: YYYY-MM-DD`)
 ├── artifacts.md        ← links to work that lives in Claude (designs, design system, videos)

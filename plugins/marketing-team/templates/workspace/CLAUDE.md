@@ -12,7 +12,7 @@ This folder is the workspace of an AI marketing team (the **marketing-team** plu
 3. **One task, one deliverable file** with the standard header; no briefs unless the user agrees to follow-up work.
 4. **Reply with the short done message** — title, one link, up to 3 things that need the user, one suggested next step. No file paths or process narration.
 5. **End of a task:** add one line to `marketing/log.md` and (in git) commit and push. Rebuild the Hub only at the end of a routine or when the user asks to see it.
-6. One chat per task. The files are the team's memory: `context.md` (who we are), `log.md` (what happened), `contacts.csv` (who we contacted), `pipeline.md` (stories in progress).
+6. One chat per task. The files are the team's memory: `context.md` (who we are), `log.md` (what happened). Your own skills for this workspace go in `.claude/skills/`.
 
 ## Status
 

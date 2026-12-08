@@ -36,8 +36,6 @@ You coordinate the marketing team. Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.m
 | Rankings, traffic, keywords, audits, competitors' content, what to write, AI answers / ChatGPT / Perplexity visibility, internal links | seo-agent |
 | Writing or rewriting a web page or article with a known topic | web-content-agent |
 | Posts, social calendar, repurposing, video | social-agent |
-| Finding launches or founders to write about, outreach asks, follow-ups | `find-launches` / `founder-ask` (run directly) |
-| Writing a launch story (interview or public evidence) | `launch-story` (run directly) |
 | Graphics, visuals, brand kit, creative sizes | design-agent |
 | Ads, paid budgets, CPA, ROAS, ad performance | ads-agent |
 | A product release or launch, sales materials, battlecards, one-pagers | gtm-agent |
@@ -77,8 +75,6 @@ Scheduled runs call this skill with a routine name. Each run starts fresh — re
 
 | Routine | When | What happens |
 |---------|------|--------------|
-| `weekly-find` | Monday | `find-launches` finds fresh candidates of the week's type; `founder-ask` drafts the week's founder asks (default 5). Adds them to `pipeline.md` and `contacts.csv` |
-| `weekly-followup` | Thursday | Follow-ups due in `contacts.csv` drafted; in research weeks, or when interview answers arrived, `launch-story` drafts the story |
 | `weekly-ai-visibility` | Monday | seo-agent runs `ai-visibility` review mode on the latest tracker data: sentiment, diagnosis, briefs |
 | `weekly-seo` | Tuesday | seo-agent runs `seo-audit` on commercial pages and pages changed recently; up to 3 briefs completed |
 | `weekly-social` | Thursday | social-agent plans next week with `social-calendar`; design-agent makes the week's graphics in one brief |
@@ -87,6 +83,4 @@ Scheduled runs call this skill with a routine name. Each run starts fresh — re
 | `monthly-refresh` | 15th | seo-agent picks the 3 pages most in need of a refresh; web-content-agent refreshes them |
 | `quarterly-strategy` | first week of the quarter | strategist reviews results and updates the strategy files |
 
-Routines in the first two rows run skills directly (no subagents except for parallel lookups). Interview and research weeks alternate. The `week:` line in `pipeline.md` names the current week; the Monday run first moves it to the new week (flipping the type), then works on it.
-
-Every routine ends with one Hub rebuild (`marketing-team:hq`, steps 1–3 and 6), one log line per deliverable, and one short summary: what's ready, what needs the user (messages to send, drafts to read).
+Routines run skills directly (subagents only for parallel lookups). Every routine ends with one Hub rebuild (`marketing-team:hq`, steps 1–3 and 6), one log line per deliverable, and one short summary: what's ready, what needs the user (drafts to read, things to approve).
