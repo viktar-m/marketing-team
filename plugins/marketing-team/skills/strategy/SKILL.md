@@ -5,7 +5,7 @@ description: 'Create or update the marketing strategy and channel strategies - c
 
 # Strategy
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/conventions.md`, the brand brief, existing `marketing/strategy/` files, recent reports (SEO, AI visibility, ads, performance) and `marketing/index.md`.
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md`, `marketing/context.md`, existing `marketing/strategy/` files, recent reports (SEO, AI visibility, ads, performance) and `marketing/index.md`.
 
 Follow `${CLAUDE_PLUGIN_ROOT}/templates/research-standards.md` and `${CLAUDE_PLUGIN_ROOT}/templates/analysis-standards.md`: every priority and rule must be specific to this company and backed by evidence or labelled as a hypothesis.
 

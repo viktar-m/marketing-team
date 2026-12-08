@@ -5,7 +5,7 @@ description: 'Track and improve how AI answer engines (ChatGPT, Perplexity, Gemi
 
 # AI visibility (AEO / GEO)
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/conventions.md`, the brand brief (section 10: names, competitors, questions) and `marketing/strategy/seo.md` if present.
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md`, `marketing/context.md`, the brand brief (only section 10: names, competitors, questions) and `marketing/strategy/seo.md` if present.
 
 Two parts work together:
 - **The tracker** (`${CLAUDE_PLUGIN_ROOT}/scripts/ai_visibility.py`) asks each AI engine the audience's questions through its API, every day, and records mentions, positions and citations in `marketing/ai-visibility/`. It runs best as a scheduled GitHub Actions workflow in the workspace repository, where API keys are stored as repository secrets.
@@ -33,9 +33,9 @@ Two parts work together:
    - Is our own site cited? If not, which of our pages should answer that question and doesn't — or doesn't answer it clearly enough to be quoted?
    - Are any answers wrong about us (pricing, features, positioning)?
 5. **Act.** Propose up to 5 actions, highest impact first, and offer to queue them as briefs (only after the user agrees):
-   - `to: web-content-agent` — pages that directly answer lost questions in quotable form: a clear one-paragraph answer, explicit entity names, comparison tables, FAQs, up-to-date facts, structured data
+   - `to: writer` — pages that directly answer lost questions in quotable form: a clear one-paragraph answer, explicit entity names, comparison tables, FAQs, up-to-date facts, structured data
    - `to: strategist` — earned-media and community opportunities on the most-cited third-party sources (reviews, listings, guest content, community answers)
-   - `to: gtm-agent` or `to: web-content-agent` — corrections where AI answers are wrong (fix the source pages they rely on)
+   - `to: strategist` or `to: writer` — corrections where AI answers are wrong (fix the source pages they rely on)
 
 ## Output
 

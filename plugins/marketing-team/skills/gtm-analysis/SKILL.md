@@ -7,11 +7,11 @@ description: 'Deep product, market and go-to-market analysis at senior-advisor l
 
 This is the team's flagship strategic deliverable. It must read like the work of a senior product marketer who studied this company for days. Read these three files first and follow them exactly:
 
-- `${CLAUDE_PLUGIN_ROOT}/templates/conventions.md`
+- `${CLAUDE_PLUGIN_ROOT}/templates/rules.md`
 - `${CLAUDE_PLUGIN_ROOT}/templates/research-standards.md` — how to research (primary, current, complete)
 - `${CLAUDE_PLUGIN_ROOT}/templates/analysis-standards.md` — how to think and write (decisions, math, no generic advice)
 
-Then read the brand brief and any strategy files. Research handed to you by the team lead is a starting point: verify anything decision-critical yourself.
+Then open only the brand brief and strategy sections the questions need (search them; don't read them whole). Research handed to you by the team lead is a starting point: verify anything decision-critical yourself.
 
 ## Step 1 — Get the questions
 
@@ -55,7 +55,7 @@ Run the self-review checklist in the analysis standards. In particular, delete o
 
 ## Step 6 — Hand-offs (only if asked or in a real workspace)
 
-Messaging (`messaging.md` via `launch-plan` conventions), briefs for web pages, comparison content and partner materials. In a test run, skip briefs.
+Messaging (`messaging.md` via `plan` conventions), briefs for web pages, comparison content and partner materials. In a test run, skip briefs.
 
 ## If you can't write files
 

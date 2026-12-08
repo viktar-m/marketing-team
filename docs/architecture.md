@@ -1,59 +1,43 @@
 # Architecture
 
-## Components
-
 ```mermaid
-flowchart TD
-    U[User request or scheduled routine] --> L[team-lead skill<br/>main Claude session]
-    B[(brand-brief.md<br/>strategy/*.md<br/>brand-kit.md)] -.read by every agent.-> L
-
-    subgraph Decide
-      ST[strategist]
-      SEO[seo-agent]
-      GTM[gtm-agent]
-    end
-    subgraph Make
-      WEB[web-content-agent]
-      SOC[social-agent]
-      DES[design-agent]
-      ADS[ads-agent]
-    end
-
-    L --> ST & SEO & GTM & WEB & SOC & DES & ADS
-    ST & SEO & GTM -->|write briefs| Q[(marketing/briefs/)]
-    WEB & SOC & ADS -->|graphic briefs| Q
-    Q -->|team lead relays by 'to:'| WEB & SOC & DES & ADS
-    WEB & SOC & DES & ADS -->|outputs| O[(content/ · design/ · ads/ · sales/)]
-    O --> R[strategist: brand-review]
+flowchart LR
+    C[(context.md 3 KB<br/>log.md last 30 lines)] -.read by every skill.-> S
+    U[You] --> S[Skill runs in your chat]
+    S -->|searches when needed| R[(brand-brief.md<br/>strategy/*.md<br/>brand-kit.md)]
+    S --> D[(one deliverable file<br/>+ one log line)]
+    S -.parallel lookups only.-> A[subagents]
     T[GitHub Action<br/>ai_visibility.py daily] -->|history.csv| AV[(ai-visibility/)]
-    AV --> SEO
-    O & Q & AV --> HQ[hub.py → hub.html]
+    D & AV --> I[hub.py → index.md<br/>optional hub.html]
 ```
 
-## Deciding is separate from making
+## Roles and skills
 
-Three agents **decide**: the strategist (strategy, campaigns, review), SEO & AI visibility (what the site needs) and GTM (launches, sales). Four agents **make**: web content, social & video, design, ads. The deciding agents never write final copy or graphics. The making agents never set strategy on their own. This keeps each agent's instructions short, and you can always trace why a piece of work exists back to the report or plan behind it.
+Four roles organise 16 skills: the **strategist** (`strategy`, `plan`, `gtm-analysis`, `review`), **SEO & AI visibility** (`seo-audit`, `content-opportunities`, `ai-visibility`), the **writer** (`article`, `page`, `social`, `sales-enablement`) and the **designer** (`graphic`). Paid ads are an optional add-on plugin.
 
-The **designer is its own agent**, not a skill inside each maker. Every graphic goes through one place, which keeps the visual identity consistent across social posts, blog posts, ads and launches.
+Skills with several jobs keep each job in its own file (for example `social/post.md`, `social/week.md`, `social/video.md`) and read only the one the task needs. That keeps descriptions few and short, and instructions small.
+
+## Speed rules
+
+- **Small shared state.** Every skill reads `templates/rules.md` (2 KB), `marketing/context.md` (under 3 KB) and the last 30 lines of `marketing/log.md`. The brand brief, strategy and work index are reference files that skills search with `grep` instead of reading whole.
+- **No hand-offs for single tasks.** A request that matches one skill runs that skill in the current chat. `team-lead` is only for unclear requests, work across several skills, and routines. Agents (subagents) are used to run independent pieces side by side, with a short brief carrying exactly the facts they need.
+- **Budgets.** Research-heavy skills cap their searches and page fetches.
+- **No paperwork by default.** Briefs only for follow-up work the user agreed to; dashboards only for reports with real measured numbers; the index and optional Hub page are rebuilt once at the end of a routine or when the user asks.
 
 ## Routing
 
-Claude routes by **description**: each agent and skill description says what it does and when to use it, with example requests. Descriptions don't overlap, so routing is predictable. The `team-lead` skill adds explicit rules for ambiguous requests, and defines how routines run.
+Claude routes by **description**: each skill description says what it does and when to use it. Descriptions don't overlap, so routing is predictable.
 
-## Handoffs
+## Briefs
 
-Subagents can't call each other. Briefs are only for follow-up work the user agreed to (or that a multi-agent request needs). Agents write **briefs**, Markdown files with a `to:`, `type:`, `priority:`, `due:` and `status:` header. The main session (the team lead) passes each brief to the agent named in `to:`, handling dependencies along the way: copy before design, design before ads go live, approved messaging before launch work. Briefs are files, so a scheduled run can pick up where the previous one stopped, and the HQ can show the queue.
-
-## Strategy as rules
-
-Strategy files end in a `## Rules` section of short imperative statements. Agents read the rules for their channel before working. The strategist's `brand-review` checks deliverables against those rules and quotes any rule that a piece breaks.
+Briefs (`marketing/queue/`) are notes for later work across skills, such as a campaign's asset list after the user approves the plan. They're files, so a scheduled run can pick up where the previous one stopped.
 
 ## AI visibility pipeline
 
 1. `config.json` lists the brand, its aliases, competitors and 20–40 questions customers actually ask.
 2. A **GitHub Actions workflow** in the private workspace repository runs `ai_visibility.py run` every day. API keys are stored as repository secrets, so they never enter a chat, a file or a Claude session. The script asks each engine (OpenAI Responses API with web search, Perplexity, Gemini with Google Search grounding, Claude with web search) and appends to `history.csv` and `citations.csv` whether each brand was mentioned, its position, and whether its domain was cited.
 3. `ai_visibility.py report` builds the dashboard: visibility, share of voice, citation rate, average position, 7-day trends, results per engine, most-cited sources, and the weakest questions.
-4. Each week the SEO agent reads the raw answers, scores sentiment, finds why competitors win, and writes briefs.
+4. Each week the `ai-visibility` skill reads the raw answers, scores sentiment, finds why competitors win, and lists the top actions.
 
 Mention detection matches whole words and is case-insensitive, across a brand's name and aliases. A citation counts when the cited domain is the brand's domain or one of its subdomains. Share of voice is a brand's mentions divided by all tracked-brand mentions.
 

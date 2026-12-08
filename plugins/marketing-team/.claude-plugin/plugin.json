@@ -1,8 +1,8 @@
 {
   "name": "marketing-team",
   "displayName": "AI Marketing Team",
-  "version": "0.7.0",
-  "description": "A 7-agent AI marketing team for Claude: strategist, SEO & AI visibility, web content, social & video, design, paid ads, and GTM & sales \u2014 sharing one brand brief, handing work to each other through briefs, with visual dashboards and a Marketing HQ.",
+  "version": "0.9.0",
+  "description": "An AI marketing team for Claude: strategist, SEO & AI visibility, writer and designer. 16 skills, a 5-minute quick start (/marketing-team:start <url>), and small shared files instead of long prompts, so tasks stay fast.",
   "author": {
     "name": "Viktar"
   },
@@ -15,7 +15,6 @@
     "ai-visibility",
     "content",
     "social-media",
-    "ads",
     "design",
     "gtm",
     "sales-enablement",

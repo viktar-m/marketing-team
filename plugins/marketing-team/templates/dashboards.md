@@ -6,7 +6,8 @@ The team's work should look like a tool, not a pile of text. Every report with n
 
 - **One self-contained HTML file** in `marketing/dashboards/` (or next to the plan it belongs to): inline CSS, inline SVG charts, no external scripts, fonts or CDNs — it must open anywhere, offline, and survive being published as an artifact.
 - **Delivering it:** if the session can publish or open artifacts, publish the dashboard so it appears as a page the user can open and share; otherwise send or link the file. In a git workspace, commit it so it's viewable later.
-- If a data-visualisation skill is available in the session (e.g., `dataviz`), follow it — its rules win over the defaults below.
+- **Only when it earns its cost.** Make a dashboard when the report has real measured numbers (tool data, tracker data, ad data) or the user asks for one. A report of judgement calls doesn't need one: the Markdown report is the deliverable.
+- If a data-visualisation skill is available in the session (e.g., `dataviz`) and you are making a dashboard, follow it — its rules win over the defaults below.
 
 ## Layout
 
@@ -48,4 +49,4 @@ Surfaces: light `#fcfcfb` on page `#f6f6f4`, text `#0b0b0b` / secondary `#52514e
 
 ## Check before delivering
 
-Render it (e.g., Playwright screenshot) and look: labels don't collide, nothing overflows on a 390 px-wide phone screen, numbers match the Markdown report.
+If a browser is available, render it once and look: labels don't collide, nothing overflows on a 390 px-wide phone screen, numbers match the Markdown report.

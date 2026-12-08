@@ -3,12 +3,17 @@
   "owner": {
     "name": "Viktar"
   },
-  "description": "A team of AI marketing agents for Claude that share one brand brief and hand work to each other.",
+  "description": "An AI marketing team for Claude: 4 roles and 16 skills that share one short context file, plus an optional ads add-on.",
   "plugins": [
     {
       "name": "marketing-team",
       "source": "./plugins/marketing-team",
-      "description": "Strategist, SEO & AI visibility, web content, social & video, design, ads, and GTM & sales agents with 25 skills, visual dashboards and a Marketing HQ."
+      "description": "Strategist, SEO & AI visibility, writer and designer: 16 skills, a 5-minute quick start, and a team that remembers your brand through small shared files."
+    },
+    {
+      "name": "marketing-team-ads",
+      "source": "./plugins/marketing-team-ads",
+      "description": "Optional add-on: Google, LinkedIn and Meta ad campaigns, copy and performance reviews."
     }
   ]
 }
