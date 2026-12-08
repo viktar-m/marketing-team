@@ -28,7 +28,7 @@ Defaults: audience = the brief's main segment; length = 1,200–1,800 words; CTA
    - Short paragraphs (1–4 sentences); lists and tables where they make scanning easier.
    - Sentence-level clarity: active voice, specific verbs, no filler openings ("In today's fast-paced world…").
 5. **Optimise:** primary keyword in the title, H1, intro and at least one H2, naturally. Cover secondary keywords and related questions. Add 2–5 external links to credible sources.
-6. **Internal linking** (only if the article goes on the user's own site): follow the light version in `${CLAUDE_PLUGIN_ROOT}/skills/page/linking.md`: 3 to 5 links out written into the draft, and up to 3 existing pages that should link to it, with exact edits.
+6. **Internal linking** (only if the article goes on the user's own site; no need to read `page/linking.md`): (a) use `marketing/site/site-index.md` if it exists, otherwise fetch the sitemap once and save the URL list there; (b) write 3 to 5 links out into the draft, with descriptive anchors; (c) name up to 3 existing pages that should link to this one, fetch only those, and give the exact sentence edit (current text → new text, anchor).
 7. **Graphics:** describe the cover image and any diagrams the article needs (purpose, message, size, placement) in the notes, and offer to have the designer make them (queue a brief only if the user says yes).
 8. **Self-review** with the checklist below. Fix, don't just note.
 

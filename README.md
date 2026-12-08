@@ -48,11 +48,11 @@ Earlier versions were slow and token-hungry: every task made a fresh agent rerea
 
 | Test task (same site, same request) | Before (v0.7) | Now (v0.9) |
 |---|---|---|
-| Blog article, Kanbanq | 98k tokens · 20 tool calls · 2.1 min | 88k tokens · 16 tool calls · 2.2 min |
-| SEO audit of 2 pages, Modem | 108k tokens · 29 tool calls · 3.1 min | 91k tokens · 19 tool calls · 2.7 min |
-| Quick start | not available | 69k tokens · 7–8 tool calls · under 1 min |
+| Blog article, Kanbanq | 98k tokens · 20 tool calls · 2.1 min | 81k tokens · 17 tool calls · 1.8 min |
+| SEO audit of 2 pages, Modem | 108k tokens · 29 tool calls · 3.1 min | 75k tokens · 12 tool calls · 1.6 min |
+| Quick start | not available | 69k tokens · 8 tool calls · 52 seconds |
 
-These were measured on fresh test workspaces with a 2 KB brand brief, so they understate the old cost. In a real workspace that has grown (a 27 KB brief and 54 KB strategy), the old version read another 28,000 to 60,000 tokens of files on every task and paid it again on each hand-off. The new version reads the same 5 KB however large the workspace grows. Token counts include Claude's own fixed overhead for each run.
+Measured on 8 Dec 2026 on the released v0.9 (run directly, as a user would). These were measured on fresh test workspaces with a 2 KB brand brief, so they understate the old cost. In a real workspace that has grown (a 27 KB brief and 54 KB strategy), the old version read another 28,000 to 60,000 tokens of files on every task and paid it again on each hand-off. The new version reads the same 5 KB however large the workspace grows. Token counts include Claude's own fixed overhead for each run.
 
 ## Install
 
