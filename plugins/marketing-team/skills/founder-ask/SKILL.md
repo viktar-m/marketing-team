@@ -5,11 +5,13 @@ description: 'Draft a short personal message asking a founder if we can write ab
 
 # Founder ask
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md`, `marketing/context.md` (voice and red lines), `marketing/contacts.csv`, and the founder's rows in `marketing/pipeline.md` or the `find-launches` report. If the workspace has an outreach voice note or an approved template (search `marketing/` for `outreach`), follow it exactly. Nothing else.
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md`, `marketing/context.md` (voice and red lines), `marketing/contacts.csv`, and the founder's rows in `marketing/pipeline.md` or the `find-launches` report. If the workspace has approved outreach templates or interview questions (search `marketing/strategy/` for "interview questions" and "Outreach templates"; `context.md` may point to them), use those instead of the defaults below and follow them exactly. Nothing else.
+
+Skip founders who already have an ask drafted or sent (`contacts.csv` status `drafted`, `sent` or later).
 
 ## First ask
 
-For each founder (at most 3 per run unless the user asks for more):
+For each founder (default 5 per run, or what the workspace plan says):
 
 1. **One real detail.** Find one specific thing from their launch you genuinely found interesting (a post, a choice they made, a number they shared). Link it in the notes, not in the message.
 2. **Write the message** for the channel (email or LinkedIn). Human and curious, no pitch, no call link, no invented problem. Under 90 words for email, under 60 for a LinkedIn note. It says:

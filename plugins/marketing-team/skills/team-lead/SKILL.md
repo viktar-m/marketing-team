@@ -76,7 +76,7 @@ Scheduled runs call this skill with a routine name. Each run starts fresh — re
 
 | Routine | When | What happens |
 |---------|------|--------------|
-| `weekly-find` | Monday | `find-launches` finds 5 fresh launch candidates; in interview weeks `founder-ask` drafts up to 3 asks. Adds them to `pipeline.md` and `contacts.csv` |
+| `weekly-find` | Monday | `find-launches` finds fresh candidates of the week's type; `founder-ask` drafts the week's founder asks (default 5). Adds them to `pipeline.md` and `contacts.csv` |
 | `weekly-followup` | Thursday | Follow-ups due in `contacts.csv` drafted; in research weeks, or when interview answers arrived, `launch-story` drafts the story |
 | `weekly-ai-visibility` | Monday | seo-agent runs `ai-visibility` review mode on the latest tracker data: sentiment, diagnosis, briefs |
 | `weekly-seo` | Tuesday | seo-agent runs `seo-audit` on commercial pages and pages changed recently; up to 3 briefs completed |
@@ -86,6 +86,6 @@ Scheduled runs call this skill with a routine name. Each run starts fresh — re
 | `monthly-refresh` | 15th | seo-agent picks the 3 pages most in need of a refresh; web-content-agent refreshes them |
 | `quarterly-strategy` | first week of the quarter | strategist reviews results and updates the strategy files |
 
-Routines in the first two rows run skills directly (no subagents except for parallel lookups). Interview and research weeks alternate; `pipeline.md` says which week it is (its last `week:` line), and the routine flips it.
+Routines in the first two rows run skills directly (no subagents except for parallel lookups). Interview and research weeks alternate. The `week:` line in `pipeline.md` names the current week; the Monday run first moves it to the new week (flipping the type), then works on it.
 
 Every routine ends with one Hub rebuild (`marketing-team:hq`, steps 1–3 and 6), one log line per deliverable, and one short summary: what's ready, what needs the user (messages to send, drafts to read).
