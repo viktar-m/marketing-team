@@ -145,4 +145,4 @@ Design canvases, the design system, Motion videos and published dashboards live 
 
 ## 9. Visuals and dashboards
 
-Reports with numbers also get a visual dashboard per `${CLAUDE_PLUGIN_ROOT}/templates/dashboards.md`, saved in `marketing/dashboards/` and linked from the deliverable's header (`dashboard:`). Produce Word, PowerPoint or PDF only when asked. Work autonomously: make sensible choices and state them in the notes; ask only when a missing input would make the result wrong.
+Reports with real measured numbers (tool, tracker or ad data) also get a visual dashboard per `${CLAUDE_PLUGIN_ROOT}/templates/dashboards.md`, saved in `marketing/dashboards/` and linked from the deliverable's header (`dashboard:`). Produce Word, PowerPoint or PDF only when asked. Work autonomously: make sensible choices and state them in the notes; ask only when a missing input would make the result wrong.

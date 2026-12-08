@@ -12,7 +12,7 @@ Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md` and `marketing/context.md` first
 - **Single page:** a URL the user gives.
 - **Section:** e.g. `/blog/` — sample up to 15 pages, favouring the most important (commercial pages and top traffic pages, if data is available).
 - **Site:** home page, the commercial pages in the brief, and a sample of up to 15 other pages.
-- **Recurring weekly run:** the commercial pages in the brief, plus pages published or refreshed in the last 30 days (from `marketing/index.md`). Compare with the previous audit in `marketing/research/` and focus on what changed.
+- **Recurring weekly run:** the commercial pages in the brief, plus pages published or refreshed in the last 30 days (search `marketing/log.md` and `marketing/index.md` with `grep`). Compare with the previous audit in `marketing/research/` and focus on what changed.
 
 ## Data
 
@@ -65,5 +65,5 @@ Every file you save starts with the header from the conventions (§3: title, typ
    - Findings table: page | issue | impact | effort | fix
    - Quick wins the user can do in minutes (titles, meta descriptions, alt text) written out in full, ready to paste
    - What couldn't be checked and why
-2. **Dashboard** `marketing/dashboards/seo-audit.html` per `${CLAUDE_PLUGIN_ROOT}/templates/dashboards.md`: health score tiles, issues by impact, clicks and position trends if data is connected, and the action list.
+2. **Dashboard** (only with real Search Console or SEO-tool data, or if the user asks) `marketing/dashboards/seo-audit.html` per `${CLAUDE_PLUGIN_ROOT}/templates/dashboards.md`: health score tiles, issues by impact, clicks and position trends if data is connected, and the action list.
 3. **Proposed actions** — offer to queue them as briefs `to: writer` (only after the user agrees) for fixes that need writing — a refresh, a new section, a new page — using `${CLAUDE_PLUGIN_ROOT}/templates/brief.md`. At most 5 per run, highest priority first.

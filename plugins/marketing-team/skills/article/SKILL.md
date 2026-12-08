@@ -5,7 +5,7 @@ description: 'Write a complete, publish-ready blog article from a short input �
 
 # Blog article
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md` and `marketing/context.md` first. Budget: at most 8 searches and 6 page fetches. If you were given a content brief, it overrides the defaults below.
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md` and `marketing/context.md` first. Budget: at most 8 searches and 9 page fetches (about 5 for research, 4 for internal links). If you were given a content brief, it overrides the defaults below.
 
 ## Inputs
 
@@ -19,7 +19,7 @@ Defaults: audience = the brief's main segment; length = 1,200–1,800 words; CTA
 2. **Research.**
    - Search the primary keyword and read the top 3–5 results. Note what they all cover (table stakes) and what they miss (your angle).
    - Gather facts from primary sources (official docs, original research, standards bodies) over aggregators. Keep the source URL for every fact.
-   - Check `marketing/index.md` and the site for our own related pages to link to.
+   - Our own related pages come from the internal-linking step (step 6); don't read `marketing/index.md` whole.
 3. **Outline:** a working title, an intro that answers the question fast, 4–8 H2 sections in a logical order, H3s only where a section needs them, and a conclusion with the CTA.
 4. **Draft** in the brand voice:
    - The first 100 words say what the reader will get and give the short answer.

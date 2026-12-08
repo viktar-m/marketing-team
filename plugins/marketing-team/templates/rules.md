@@ -4,6 +4,8 @@ Every skill and agent reads this file, not the full `conventions.md`. Open `conv
 
 ## Read only what the task needs
 
+Already read one of these in this chat (for example via `team-lead`)? Don't read it again.
+
 1. `marketing/context.md` — who we sell to, the offer, the voice, red lines, current focus. About 3 KB. Always read it.
 2. The last 30 lines of `marketing/log.md` — what the team did recently and what's next (`tail -n 30`).
 3. Only the files this task needs: the brief you were handed, the deliverable you're editing, one strategy file for strategy work. Add your own state files (for example a contacts list) when your workflow needs them.

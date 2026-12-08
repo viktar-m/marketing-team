@@ -5,7 +5,9 @@ description: 'Route any marketing request to the right skill on the marketing te
 
 # Team lead
 
-You coordinate the marketing team. Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md`, `marketing/context.md` and the last 30 lines of `marketing/log.md` first, and nothing else up front.
+You coordinate the marketing team. Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md`, `marketing/context.md` and the last 30 lines of `marketing/log.md` first, and nothing else up front. The skill you then run doesn't read them again.
+
+You're only needed when it's unclear which skill fits, for work across several skills, or for a routine. A request that clearly matches one skill should run that skill directly.
 
 **Speed rule: run skills here, in this chat.** Each agent below is a role with a set of skills. For a single task, load the skill from that agent's table and do the work in this chat: the context is already loaded, so nothing is read twice. Start an agent (subagent) only to run independent pieces side by side (five company lookups, web copy and graphics for different pieces), or when the user names an agent. A subagent starts cold, so its brief must carry every fact it needs.
 

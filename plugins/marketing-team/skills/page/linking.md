@@ -1,6 +1,6 @@
 # Internal linking
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md`, `marketing/context.md` and the brand brief sections on website and key pages.
+Used as a step inside `page` and `article`; the context they read is enough.
 
 ## Light version (default inside `page` and `article`)
 
@@ -25,7 +25,7 @@ Indexed: YYYY-MM-DD · Source: <sitemap URL>
 ```
 
 - If it's missing or older than 30 days, build it: fetch the sitemap (try `/sitemap.xml`, `/sitemap_index.xml`, or the `Sitemap:` line in `/robots.txt`). Record every URL with its type (product, pricing, blog, docs, landing, comparison, other). Fetch titles and topics for the pages that matter most: commercial pages from the brief, and pages in the same section and topic as the current task. For large sites (500+ URLs), index all URLs but only fetch details for the relevant sections.
-- Add pages the team produced since the last index from `marketing/index.md`.
+- Add pages the team produced since the last index (search `marketing/log.md`).
 - Use connected tools when available (Search Console's top pages, an SEO tool's site crawl) to mark the pages with the most traffic or links — they're the strongest pages to link **from**.
 
 ## Step 2 — Links out (inside the new or updated piece)
