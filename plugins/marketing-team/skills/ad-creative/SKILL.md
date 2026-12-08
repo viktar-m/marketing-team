@@ -5,7 +5,7 @@ description: 'Write ad copy and creative concepts for Google Ads (responsive sea
 
 # Ad creative
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/conventions.md`, the brand brief, `marketing/strategy/paid.md`, the campaign plan, the landing page, and recent ad reports (what has won before).
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md`, `marketing/context.md`, `marketing/strategy/paid.md`, the campaign plan, the landing page, and recent ad reports (what has won before).
 
 ## Field limits (working defaults — verify against current platform specs)
 

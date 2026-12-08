@@ -5,7 +5,7 @@ description: 'Prepare a short marketing video for production - define the goal a
 
 # Video brief
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/conventions.md`, the brand brief, the brand kit (`marketing/design/brand-kit.md`), `marketing/strategy/social.md`, and the brief or launch kit behind the video.
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md`, `marketing/context.md`, the brand kit (`marketing/design/brand-kit.md`), `marketing/strategy/social.md`, and the brief or launch kit behind the video.
 
 A good video brief does two jobs: it gets the right raw material collected, and it gives the video tool everything it needs to make the piece in one pass. Work in two phases.
 

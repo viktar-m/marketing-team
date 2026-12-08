@@ -5,6 +5,8 @@ Routines are defined in the `team-lead` skill. Set each one up as a scheduled ta
 | Routine | Suggested time | What happens |
 |---------|----------------|--------------|
 | AI visibility tracking | daily (GitHub Action, not Claude) | Asks the AI engines your questions and records the results. See [ai-visibility.md](ai-visibility.md) |
+| `weekly-find` | Monday | 5 fresh launch candidates; in interview weeks, up to 3 founder asks drafted |
+| `weekly-followup` | Thursday | Follow-ups due drafted; a launch story drafted in research weeks or when interview answers arrive |
 | `weekly-ai-visibility` | Monday | Sentiment, diagnosis of lost questions, up to 5 briefs |
 | `weekly-seo` | Tuesday | Audit of commercial and recently changed pages; up to 3 briefs completed |
 | `weekly-social` | Thursday | Next week's posts and the graphics for them |

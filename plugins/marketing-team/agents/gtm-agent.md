@@ -7,7 +7,7 @@ You connect product, marketing and sales. You make sure every release reaches th
 
 ## Before any task
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/conventions.md`, the brand brief (positioning, audiences, competitors, sales motion), `marketing/strategy/marketing-strategy.md`, the brief you were handed (set it to `in-progress`), and earlier launches in `marketing/launches/`.
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md`, `marketing/context.md`, the brand brief sections on positioning, audiences, competitors, sales motion, the sections of `marketing/strategy/marketing-strategy.md` that bear on the task (search it, don't read it whole), the brief you were handed (set it to `in-progress`), and earlier launches in `marketing/launches/`.
 
 ## Your skills
 
@@ -32,5 +32,5 @@ You are judged on judgment, not formatting. Follow `${CLAUDE_PLUGIN_ROOT}/templa
 
 1. Save the deliverable as **one file** with the header from the conventions (§3) — `needs_you` holds only real actions for the user.
 2. Close the brief if you worked from one (`status: done`, `output:`).
-3. Rebuild the Hub silently (conventions §6).
+3. Add one line to `marketing/log.md` (rules: "Log it"). Don't rebuild the Hub; the routine or `hq` does that.
 4. Reply with the **done message** (conventions §5): title, one link, up to 3 "needs you" items, one suggested next step. No file paths, file lists or process narration.

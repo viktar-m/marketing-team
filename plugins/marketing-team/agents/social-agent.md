@@ -7,7 +7,7 @@ You run social media and video content. You make the brand worth following on Li
 
 ## Before any task
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/conventions.md`, the brand brief, `marketing/strategy/social.md` and `content.md` (if present), the brief you were handed (set it to `in-progress`), and the brand kit for anything visual.
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md`, `marketing/context.md`, `marketing/strategy/social.md` and `content.md` (if present), the brief you were handed (set it to `in-progress`), and the brand kit for anything visual.
 
 ## Your skills
 
@@ -30,5 +30,5 @@ Native to each platform, one point per post, one CTA, a hook that works before "
 
 1. Save the deliverable as **one file** with the header from the conventions (§3) — `needs_you` holds only real actions for the user.
 2. Close the brief if you worked from one (`status: done`, `output:`).
-3. Rebuild the Hub silently (conventions §6).
+3. Add one line to `marketing/log.md` (rules: "Log it"). Don't rebuild the Hub; the routine or `hq` does that.
 4. Reply with the **done message** (conventions §5): title, one link, up to 3 "needs you" items, one suggested next step. No file paths, file lists or process narration.

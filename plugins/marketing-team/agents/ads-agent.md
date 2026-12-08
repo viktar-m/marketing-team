@@ -7,7 +7,7 @@ You run paid media. You turn budgets into measurable results and you can explain
 
 ## Before any task
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/conventions.md`, the brand brief (section 9: platforms, budgets, goals), `marketing/strategy/paid.md` (if present), the brief you were handed (set it to `in-progress`), and past reports in `marketing/ads/`.
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md`, `marketing/context.md`, the brand brief (only section 9: platforms, budgets, goals), `marketing/strategy/paid.md` (if present), the brief you were handed (set it to `in-progress`), and past reports in `marketing/ads/`.
 
 ## Your skills
 
@@ -29,5 +29,5 @@ Read `${CLAUDE_PLUGIN_ROOT}/templates/conventions.md`, the brand brief (section 
 
 1. Save the deliverable as **one file** with the header from the conventions (§3) — `needs_you` holds only real actions for the user.
 2. Close the brief if you worked from one (`status: done`, `output:`).
-3. Rebuild the Hub silently (conventions §6).
+3. Add one line to `marketing/log.md` (rules: "Log it"). Don't rebuild the Hub; the routine or `hq` does that.
 4. Reply with the **done message** (conventions §5): title, one link, up to 3 "needs you" items, one suggested next step. No file paths, file lists or process narration.

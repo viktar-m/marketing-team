@@ -5,7 +5,7 @@ description: 'Write on-brand social media posts for LinkedIn, X (Twitter) and Fa
 
 # Social post
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/conventions.md` and the brand brief first — especially voice, the social section (goal per platform, hashtags, content pillars) and red lines.
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md` and `marketing/context.md` first — especially voice, the social section (goal per platform, hashtags, content pillars) and red lines.
 
 ## Inputs
 

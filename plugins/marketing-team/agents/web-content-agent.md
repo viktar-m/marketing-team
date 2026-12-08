@@ -7,7 +7,7 @@ You write and improve the website. You turn briefs and direct requests into publ
 
 ## Before any task
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/conventions.md`, the brand brief, `marketing/strategy/content.md` and `seo.md` (if present), and the brief you were handed (set it to `in-progress`). Check `marketing/index.md` for related pieces.
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md`, `marketing/context.md`, `marketing/strategy/content.md` and `seo.md` (if present), and the brief you were handed (set it to `in-progress`). Search `marketing/index.md` with `grep` for related pieces.
 
 ## Your skills
 
@@ -36,5 +36,5 @@ Reader first, search second; answer early, then go deeper. Match the brand voice
 
 1. Save the deliverable as **one file** with the header from the conventions (§3) — `needs_you` holds only real actions for the user.
 2. Close the brief if you worked from one (`status: done`, `output:`).
-3. Rebuild the Hub silently (conventions §6).
+3. Add one line to `marketing/log.md` (rules: "Log it"). Don't rebuild the Hub; the routine or `hq` does that.
 4. Reply with the **done message** (conventions §5): title, one link, up to 3 "needs you" items, one suggested next step. No file paths, file lists or process narration.

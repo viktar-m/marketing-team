@@ -5,7 +5,7 @@ description: 'Plan a marketing campaign or promotion end to end - objective, aud
 
 # Campaign and promo plan
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/conventions.md`, the brand brief, `marketing/strategy/marketing-strategy.md` and the channel strategies, and past campaigns in `marketing/campaigns/` (what worked before).
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md`, `marketing/context.md`, `marketing/strategy/marketing-strategy.md` and the channel strategies, and past campaigns in `marketing/campaigns/` (what worked before).
 
 Research follows `${CLAUDE_PLUGIN_ROOT}/templates/research-standards.md` (primary, current sources; dated facts).
 

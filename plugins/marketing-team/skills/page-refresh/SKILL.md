@@ -5,7 +5,7 @@ description: 'Refresh an existing web page from its URL or pasted copy — diagn
 
 # Page refresh
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/conventions.md` and the brand brief first. If you were given a content brief, it overrides the defaults below.
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md` and `marketing/context.md` first. If you were given a content brief, it overrides the defaults below.
 
 A refresh improves what exists; it isn't a rewrite for its own sake. Keep what works — especially sections and phrasing that already rank — and change what doesn't.
 
@@ -50,4 +50,4 @@ Save to `marketing/web/<name>.md` (e.g. `marketing/web/homepage-refresh.md`), he
 
 Put only real actions in `needs_you` (e.g., "Choose a hero headline", "Confirm the price in section 2").
 
-If you worked from a brief, close it. Rebuild the Hub and reply with the done message (conventions §5–6).
+If you worked from a brief, close it. Add one line to `marketing/log.md` and reply with the done message (rules: "Log it", "Reply").

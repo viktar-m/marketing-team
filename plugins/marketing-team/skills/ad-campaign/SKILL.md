@@ -5,7 +5,7 @@ description: 'Plan a paid campaign on Google Ads, LinkedIn Ads or Meta Ads - obj
 
 # Ad campaign plan
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/conventions.md`, the brand brief (section 9), `marketing/strategy/paid.md`, the campaign plan or launch kit behind this (if any), and past reports in `marketing/ads/`.
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md`, `marketing/context.md`, the brand brief (only section 9), `marketing/strategy/paid.md`, the campaign plan or launch kit behind this (if any), and past reports in `marketing/ads/`.
 
 ## Workflow
 

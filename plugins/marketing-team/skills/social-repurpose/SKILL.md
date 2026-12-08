@@ -5,7 +5,7 @@ description: 'Turn a long piece — a blog article, web page, page refresh, repo
 
 # Social repurpose
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/conventions.md` and the brand brief first.
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md` and `marketing/context.md` first.
 
 One good article holds several posts. The goal is a small set of posts that each stand alone and each send the right reader back to the source.
 

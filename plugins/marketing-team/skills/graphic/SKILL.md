@@ -5,7 +5,7 @@ description: 'Design on-brand marketing graphics and export them as PNG in every
 
 # Graphic
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/conventions.md`, the brand brief, `marketing/design/brand-kit.md` (run `brand-kit` first if it's missing) and the brief.
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md`, `marketing/context.md`, `marketing/design/brand-kit.md` (run `brand-kit` first if it's missing) and the brief.
 
 ## Where to make it
 

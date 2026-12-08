@@ -5,7 +5,7 @@ description: 'Create or update the visual brand kit every graphic follows - logo
 
 # Brand kit
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/conventions.md` and the brand brief.
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md` and `marketing/context.md`.
 
 ## Sources, in order of trust
 

@@ -5,7 +5,7 @@ description: 'Plan a product launch or release end to end - launch tier, positio
 
 # Launch plan
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/conventions.md`, the brand brief, `marketing/strategy/marketing-strategy.md`, and previous launches in `marketing/launches/` (reuse what worked).
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md`, `marketing/context.md`, `marketing/strategy/marketing-strategy.md`, and previous launches in `marketing/launches/` (reuse what worked).
 
 Research follows `${CLAUDE_PLUGIN_ROOT}/templates/research-standards.md` (primary, current sources; dated facts).
 

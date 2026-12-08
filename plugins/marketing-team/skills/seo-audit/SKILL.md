@@ -5,7 +5,7 @@ description: 'Run an SEO audit of a website, a section of it, or a single page â
 
 # SEO audit
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/conventions.md` and the brand brief first.
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md` and `marketing/context.md` first.
 
 ## Scope
 

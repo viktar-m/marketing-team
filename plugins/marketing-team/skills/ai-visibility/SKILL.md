@@ -5,7 +5,7 @@ description: 'Track and improve how AI answer engines (ChatGPT, Perplexity, Gemi
 
 # AI visibility (AEO / GEO)
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/conventions.md`, the brand brief (section 10: names, competitors, questions) and `marketing/strategy/seo.md` if present.
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md`, `marketing/context.md`, the brand brief (only section 10: names, competitors, questions) and `marketing/strategy/seo.md` if present.
 
 Two parts work together:
 - **The tracker** (`${CLAUDE_PLUGIN_ROOT}/scripts/ai_visibility.py`) asks each AI engine the audience's questions through its API, every day, and records mentions, positions and citations in `marketing/ai-visibility/`. It runs best as a scheduled GitHub Actions workflow in the workspace repository, where API keys are stored as repository secrets.

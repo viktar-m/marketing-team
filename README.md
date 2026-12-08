@@ -27,8 +27,9 @@ Team lead ─▶ GTM agent       tiers the launch, writes messaging, builds the 
 | **Design** | Brand kit and every graphic: social, blog, pages, ads, launches, promos | `brand-kit` · `graphic` |
 | **Ads** | Google, LinkedIn and Meta campaign plans, ad copy and creative, optimisation | `ad-campaign` · `ad-creative` · `ad-optimization` |
 | **GTM & sales** | Product and market analysis, launches, sales enablement | `gtm-analysis` · `launch-plan` · `sales-enablement` |
+| **Launch stories** | Find fresh launches, ask founders for an interview, write the story | `find-launches` · `founder-ask` · `launch-story` |
 
-Team skills: **`team-lead`** routes requests and runs the routines · **`workspace-setup`** turns an empty repo into a ready workspace · **`brand-setup`** writes the brand brief · **`hq`** shows the Marketing Hub.
+Team skills: **`team-lead`** routes requests and runs the routines · **`workspace-setup`** turns an empty repo into a ready workspace · **`brand-setup`** writes the brand brief · **`hq`** shows the Marketing Hub. Every skill reads only `templates/rules.md` (2 KB) up front; `templates/conventions.md` is the full reference.
 
 ## Highlights
 
@@ -51,12 +52,13 @@ Reports come with self-contained dashboards (light and dark mode, colour-blind-s
 
 ## How it works
 
-1. **Brand brief:** `marketing/brand-brief.md` holds product facts, audiences, positioning, voice, keywords, platforms, CTAs, the AI visibility questions and red lines.
-2. **Strategy rules:** `marketing/strategy/*.md` are short, checkable rules written by the strategist. Every agent reads the ones for its channel.
-3. **Routing by description:** Claude matches each request to an agent and skill. Ask in plain words, or call a skill directly, e.g. `/marketing-team:seo-audit`.
-4. **Briefs as handoffs:** agents write briefs to `marketing/briefs/`, addressed to the agent that should act on them. The team lead passes them on in priority order.
-5. **Team memory:** every deliverable carries a short header (status, summary, what needs you); the Hub indexes them in `marketing/index.md`.
-6. **Routines:** weekly AI visibility, SEO, social and ads reviews, plus monthly gap and refresh runs, run as scheduled tasks. See [docs/scheduling.md](docs/scheduling.md).
+1. **Small shared state, read every time:** `marketing/context.md` (a 3 KB summary of who you sell to, the offer, voice, red lines and current focus) and the last 30 lines of `marketing/log.md` (what the team did recently). That's all a skill reads up front, so tasks start fast.
+2. **Reference files, searched when needed:** `marketing/brand-brief.md` (the full brief) and `marketing/strategy/*.md` (checkable rules). Skills open the section they need instead of reading them whole.
+3. **Skills run in your chat.** The agents are roles; for a single task the skill runs directly, so nothing is read twice. Subagents are used only to run independent pieces side by side.
+4. **Routing by description:** Claude matches each request to an agent and skill. Ask in plain words, or call a skill directly, e.g. `/marketing-team:seo-audit`.
+5. **Briefs as handoffs:** agents write briefs to `marketing/briefs/`, addressed to the agent that should act on them. The team lead passes them on in priority order.
+6. **Team memory:** every deliverable carries a short header; each finished task adds a line to `log.md`; outreach lives in `contacts.csv`, stories in progress in `pipeline.md`. The Hub is rebuilt at the end of each routine.
+7. **Routines:** a Monday "find launches" and Thursday "follow up and draft" run, weekly AI visibility, SEO, social and ads reviews, plus monthly gap and refresh runs, run as scheduled tasks. See [docs/scheduling.md](docs/scheduling.md).
 
 Details: [docs/architecture.md](docs/architecture.md).
 
@@ -91,7 +93,10 @@ The team works in a `marketing/` folder — a local folder or a **private git re
 marketing/
 ├── hub.html          ← the Marketing Hub: open this
 ├── goals.md          ← your goals; the Hub shows progress
-├── brand-brief.md    strategy/
+├── context.md        ← 3 KB summary every skill reads
+├── log.md            ← one line per finished task
+├── contacts.csv  pipeline.md   ← outreach and stories in progress
+├── brand-brief.md    strategy/   ← full reference
 ├── web/  social/  video/  design/  ads/  sales/
 ├── launches/  campaigns/  research/
 └── queue/            briefs waiting for an agent

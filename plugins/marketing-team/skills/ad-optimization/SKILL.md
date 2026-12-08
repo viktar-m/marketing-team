@@ -5,7 +5,7 @@ description: 'Analyse paid ad performance on Google Ads, LinkedIn Ads and Meta A
 
 # Ad optimisation
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/conventions.md`, the brand brief, `marketing/strategy/paid.md` (targets and guardrails), the campaign plans, and previous reports in `marketing/ads/`.
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md`, `marketing/context.md`, `marketing/strategy/paid.md` (targets and guardrails), the campaign plans, and previous reports in `marketing/ads/`.
 
 ## Data
 

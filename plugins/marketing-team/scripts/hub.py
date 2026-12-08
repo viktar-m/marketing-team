@@ -47,7 +47,7 @@ FOLDER_AREA = {"web": "content", "content": "content", "social": "social", "vide
                "design": "design", "ads": "ads", "sales": "gtm", "launches": "gtm", "campaigns": "strategy",
                "strategy": "strategy", "ai-visibility": "seo"}
 SKIP_DIRS = {"ai-visibility", "site", "dashboards", "assets", "templates", "data", ".git", "node_modules"}
-SKIP_FILES = {"index.md", "artifacts.md", "content-inventory.md", "README.md", "goals.md"}
+SKIP_FILES = {"index.md", "artifacts.md", "content-inventory.md", "README.md", "goals.md", "log.md", "pipeline.md"}
 BRIEF_DIRS = {"queue", "briefs"}
 DONE = {"approved", "published", "done", "live", "complete", "completed"}
 

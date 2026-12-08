@@ -5,7 +5,7 @@ description: 'Create sales enablement materials - competitive battlecards, produ
 
 # Sales enablement
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/conventions.md`, the brand brief (positioning, audiences, competitors, sales motion), launch messaging if this supports a launch, and existing materials in `marketing/sales/`.
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md`, `marketing/context.md`, the brand brief sections on positioning, audiences, competitors, sales motion, launch messaging if this supports a launch, and existing materials in `marketing/sales/`.
 
 Sales materials are used live — on a call, in a follow-up email, five minutes before a demo. Make them short, scannable and honest.
 

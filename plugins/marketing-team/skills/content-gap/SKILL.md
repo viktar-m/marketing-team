@@ -5,7 +5,7 @@ description: 'Compare our content with competitors'' to find topics, questions a
 
 # Content gap analysis
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/conventions.md` and the brand brief first.
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md` and `marketing/context.md` first.
 
 Research follows `${CLAUDE_PLUGIN_ROOT}/templates/research-standards.md` (primary, current sources; dated facts).
 

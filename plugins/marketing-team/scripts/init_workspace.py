@@ -6,6 +6,8 @@ Creates, without overwriting anything that already exists:
   .github/workflows/ai-visibility.yml        daily AI visibility tracker (schedule off by default)
   marketing/...                              the folder structure from the team conventions
   marketing/brand-brief.md                   the brand brief template, ready for brand-setup
+  marketing/context.md, log.md               the short context every skill reads, and the activity log
+  marketing/contacts.csv, pipeline.md        outreach contacts and story pipeline
   marketing/hub.html, marketing/index.md      the Marketing Hub and the work index
 
 Usage
@@ -84,6 +86,12 @@ def main(argv=None) -> int:
     if a.website:
         brief = brief.replace("- **Website:** main URL", f"- **Website:** {a.website}", 1)
     write("marketing/brand-brief.md", brief)
+    ctx = (TEMPLATES / "context-template.md").read_text().replace("<Brand>", a.product, 1).replace("YYYY-MM-DD", today, 1)
+    write("marketing/context.md", ctx)
+    write("marketing/log.md", "# Log\n\nOne line per finished task, newest last: date | type | title | file | next step\n\n"
+          f"{today} | setup | Workspace created | CLAUDE.md | next: brand-setup\n")
+    write("marketing/contacts.csv", "name,company,role,channel,handle,source,first_contact,status,next_followup,notes\n")
+    write("marketing/pipeline.md", "# Pipeline\n\nStory candidates, one line each, newest first: stage (found, asked, interviewing, drafting, published) | company | kind (interview or research) | link | next step\n\n")
     write("marketing/artifacts.md", "# Work in Claude\n\nDesigns, the design system, videos and dashboards that live in Claude.\n\n"
           "| Date | Type | Title | Link | Brief / campaign | Agent |\n|------|------|-------|------|------------------|-------|\n")
 

@@ -5,7 +5,7 @@ description: 'Create a new, focused web page that answers one specific search qu
 
 # New page
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/conventions.md` and the brand brief first. If you were given a content brief, it overrides the defaults below.
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md` and `marketing/context.md` first. If you were given a content brief, it overrides the defaults below.
 
 A page is not a short blog post. It answers **one** question, fast, for someone who searched exactly that — and shows how our product helps where it genuinely does.
 
@@ -51,4 +51,4 @@ Save to `marketing/web/<name>.md`:
 - **The page copy** exactly as it should be published — first
 - **## Notes for you:** target query and intent, internal linking (links out; links in with exact edits), graphic brief path, JSON-LD, items to verify
 
-If you worked from a brief, close it. Rebuild the Hub and reply with the done message (conventions §5–6).
+If you worked from a brief, close it. Add one line to `marketing/log.md` and reply with the done message (rules: "Log it", "Reply").

@@ -19,12 +19,28 @@ Any mix of: the company website URL, existing brand or style guides, sample cont
 3. **Infer voice from evidence.** Derive the voice section from the user's own published writing: quote one real sentence that sounds right as the "we sound like" example.
 4. **Mark gaps.** Anything you couldn't find gets `TODO:` with a short question. Don't invent positioning, audiences, statistics or competitors.
 5. **Ask once.** Put the open TODOs to the user as one short list of questions (at most 8), most important first. Positioning, audience and voice matter most; social cadence and hashtags matter least.
-6. **Finalise.** Fold the answers in, remove resolved TODOs, and save. Rebuild the Hub (conventions §6).
+6. **Finalise.** Fold the answers in, remove resolved TODOs, and save.
+6b. **Write the context file** (below), then rebuild the Hub (conventions §6).
 7. **Recommend next steps** to the user, in this order: the strategist's `strategy` (marketing strategy first), the design agent's `brand-kit`, and `ai-visibility` setup using section 10 of the brief.
+
+## Write the context file
+
+`marketing/context.md` is what every skill reads on every task, so it must stay under 3 KB (about 40 lines). The brand brief stays as the full reference. Write it from the brief using `${CLAUDE_PLUGIN_ROOT}/templates/context-template.md`:
+
+- What we sell, in two sentences, and the price points
+- Who buys: 1 to 3 audiences, one line each, with the pain in their words
+- Positioning: one line, plus the 2 or 3 differentiators
+- Voice: three words, one real "we sound like" sentence, banned words
+- Red lines: what we never say or do
+- CTA: the one action we ask for
+- Current focus: this month's 1 to 3 priorities (update when the strategy changes)
+- Where things live: website, publishing channels
+
+Rewrite `context.md` whenever the brief or the strategy changes, and keep it under the limit.
 
 ## Updating an existing brief
 
-Change only the sections the user mentions, keep everything else, and add a line at the bottom: `Updated YYYY-MM-DD: <what changed>`.
+Change only the sections the user mentions, keep everything else, and add a line at the bottom: `Updated YYYY-MM-DD: <what changed>`. Then update `marketing/context.md` if the change touches it.
 
 ## Done when
 

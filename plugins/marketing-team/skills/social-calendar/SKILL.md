@@ -5,7 +5,7 @@ description: 'Plan a week (or several) of social media posts across LinkedIn, X 
 
 # Social calendar
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/conventions.md` and the brand brief first — especially the social section: active platforms, cadence, goal per platform and content pillars.
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md` and `marketing/context.md` first — especially the social section: active platforms, cadence, goal per platform and content pillars.
 
 ## Inputs
 

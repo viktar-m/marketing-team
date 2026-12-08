@@ -5,7 +5,7 @@ description: 'Write a complete, publish-ready blog article from a short input �
 
 # Blog article
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/conventions.md` and the brand brief first. If you were given a content brief, it overrides the defaults below.
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md` and `marketing/context.md` first. If you were given a content brief, it overrides the defaults below.
 
 ## Inputs
 
@@ -84,4 +84,4 @@ word_count: <n>
 - **To verify before publishing:** <list, or "nothing">
 ```
 
-If you worked from a brief, close it. Rebuild the Hub and reply with the done message (conventions §5–6).
+If you worked from a brief, close it. Add one line to `marketing/log.md` and reply with the done message (rules: "Log it", "Reply").

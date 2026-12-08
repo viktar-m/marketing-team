@@ -5,7 +5,7 @@ description: 'Review any marketing deliverable before it ships - article, page, 
 
 # Brand review
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/conventions.md`, the brand brief, the strategy files that apply to the deliverable's channel, the brand kit (for visuals), and the brief the deliverable was made from (if any).
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md`, `marketing/context.md`, the strategy files that apply to the deliverable's channel, the brand kit (for visuals), and the brief the deliverable was made from (if any).
 
 The goal is a decision, not a lecture: can this ship, and if not, exactly what changes?
 

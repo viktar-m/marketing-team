@@ -5,7 +5,7 @@ description: 'Plan internal links for a new or updated web page - which existing
 
 # Internal linking
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/conventions.md` and the brand brief (website and key pages).
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md`, `marketing/context.md` and the brand brief sections on website and key pages.
 
 Internal links help readers find the next useful page, help search engines understand which pages matter, and spread authority to new pages. Every new or refreshed page gets links **out** and links **in**.
 
