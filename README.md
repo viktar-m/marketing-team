@@ -4,7 +4,7 @@ A small marketing team that plugs into Claude: a strategist, an SEO and AI visib
 
 Built and used by [Viktar Milasheuski](https://www.viktar.co), who launches B2B SaaS products for founders without a marketing team.
 
-## Try it in 5 minutes
+## Try it in about a minute
 
 Install it (below), open Claude in an empty folder, and type:
 

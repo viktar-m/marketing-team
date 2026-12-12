@@ -1,6 +1,6 @@
 ---
 name: setup
-description: 'Set up the full marketing workspace for a product, company or client - folders, session instructions, the brand brief and the short context file every skill reads - in an empty or partly set-up repository or folder, or update the brand brief later. Use for "set up a marketing workspace for X", a new client or product, "write / update our brand brief", or after the 5-minute start when the user wants the whole team.'
+description: 'Set up the full marketing workspace for a product, company or client - folders, session instructions, the brand brief and the short context file every skill reads - in an empty or partly set-up repository or folder, or update the brand brief later. Use for "set up a marketing workspace for X", a new client or product, "write / update our brand brief", or after the quick start when the user wants the whole team.'
 ---
 
 # Setup
