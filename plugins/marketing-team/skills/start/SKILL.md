@@ -1,11 +1,11 @@
 ---
 name: start
-description: 'Quick start for the AI marketing team - give it your website and get a first useful result in about a minute, before any setup: it reads your site, writes a short context file the team will reuse, asks at most 3 questions, then runs one quick win (homepage message check, 3 social posts from your site, or how search and AI answers see you). Use for "/marketing-team:start <url>", "get started", "try the marketing team", or a first session in an empty folder.'
+description: 'Quick start for the AI marketing team - give it your website and get a first useful result in under a minute, before any setup: it reads your site, writes a short context file the team will reuse, asks at most 3 questions, then runs one quick win (homepage message check, 3 social posts from your site, or how search and AI answers see you). Use for "/marketing-team:start <url>", "get started", "try the marketing team", or a first session in an empty folder.'
 ---
 
 # Quick start
 
-Goal: a new user sees something useful about **their own product** within about a minute. No workspace setup, brand brief, strategy or Hub first. Those come later, only if they want more.
+Goal: a new user sees something useful about **their own product** within under a minute. No workspace setup, brand brief, strategy or Hub first. Those come later, only if they want more.
 
 Keep it fast: fetch at most 4 pages, ask at most 3 questions in one message, don't start subagents, and don't read any plugin file except `${CLAUDE_PLUGIN_ROOT}/templates/context-template.md`.
 

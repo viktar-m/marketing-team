@@ -1,10 +1,10 @@
 # AI Marketing Team for Claude
 
-A small marketing team that plugs into Claude: a strategist, an SEO and AI visibility specialist, a writer and a designer. Give it your website and it gives you something useful in about a minute. Keep using it and it remembers your product, your voice and what it already did, through a few small files instead of long prompts.
+A small marketing team that plugs into Claude: a strategist, an SEO and AI visibility specialist, a writer and a designer. Give it your website and it gives you something useful in under a minute. Keep using it and it remembers your product, your voice and what it already did, through a few small files instead of long prompts.
 
 Built and used by [Viktar Milasheuski](https://www.viktar.co), who launches B2B SaaS products for founders without a marketing team.
 
-## Try it in about a minute
+## Try it in under a minute
 
 Install it (below), open Claude in an empty folder, and type:
 

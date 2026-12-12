@@ -25,7 +25,7 @@ Four roles. For a single task, run the role's skill here; start the role as an a
 
 ## 1. Check the foundations
 
-- First time, "get started", or no `marketing/context.md` and the user just wants to try the team → `marketing-team:start` (one-minute quick start).
+- First time, "get started", or no `marketing/context.md` and the user just wants to try the team → `marketing-team:start` (quick start, under a minute).
 - A new product or client that wants the full team, or an empty repo they want set up → `marketing-team:setup`.
 - No `marketing/context.md` and the task is more than a quick one-off → offer `start` (fast) or `setup` (full) first.
 - Ads requested and the add-on isn't installed → tell the user to install `marketing-team-ads` from the same marketplace.
