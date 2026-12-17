@@ -1,15 +1,15 @@
 ---
 name: start
-description: 'Quick start for the AI marketing team - give it your website and get a first useful result in about 5 minutes, before any setup: it reads your site, writes a short context file the team will reuse, asks at most 3 questions, then runs one quick win (homepage message check, 3 social posts from your site, or how search and AI answers see you). Use for "/marketing-team:start <url>", "get started", "try the marketing team", or a first session in an empty folder.'
+description: 'Quick start for the AI marketing team - give it your website and get a first useful result in under a minute, before any setup: it reads your site, writes a short context file the team will reuse, asks at most 3 questions, then runs one quick win (homepage message check, 3 social posts from your site, or how search and AI answers see you). Use for "/marketing-team:start <url>", "get started", "try the marketing team", or a first session in an empty folder.'
 ---
 
 # Quick start
 
-Goal: a new user sees something useful about **their own product** within about 5 minutes. No workspace setup, brand brief, strategy or Hub first. Those come later, only if they want more.
+Goal: a new user sees something useful about **their own product** within under a minute. No workspace setup, brand brief, strategy or Hub first. Those come later, only if they want more.
 
 Keep it fast: fetch at most 4 pages, ask at most 3 questions in one message, don't start subagents, and don't read any plugin file except `${CLAUDE_PLUGIN_ROOT}/templates/context-template.md`.
 
-## 1. Read the site (about 1 minute)
+## 1. Read the site
 
 Input: the website URL (ask for it if missing). Fetch the homepage and up to 3 pages that explain the offer: product or features, pricing, about. From them, draft:
 
@@ -35,13 +35,13 @@ Offer the quick wins in the same message, so one reply answers everything:
 
 If the user doesn't answer (for example in an unattended run), go on with your best reading of the site, mark the guesses `[CHECK]`, and run A.
 
-## 3. Save the context file (about 30 seconds)
+## 3. Save the context file
 
 Create `marketing/context.md` from `${CLAUDE_PLUGIN_ROOT}/templates/context-template.md` with what you learned, under 3 KB. Fill "Current focus" from answer 3. Create `marketing/log.md` with a first line. In a folder that already has `marketing/context.md`, update it instead of overwriting it.
 
 Every other skill reads this file first, so the next task starts fast.
 
-## 4. Run the quick win (about 2 to 3 minutes)
+## 4. Run the quick win
 
 Save the result as one file with the standard header (`title`, `type`, `status: draft`, `date`, `summary`, `needs_you`) and show the key part in the reply.
 

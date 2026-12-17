@@ -2,7 +2,7 @@
   "name": "marketing-team",
   "displayName": "AI Marketing Team",
   "version": "0.9.0",
-  "description": "An AI marketing team for Claude: strategist, SEO & AI visibility, writer and designer. 16 skills, a 5-minute quick start (/marketing-team:start <url>), and small shared files instead of long prompts, so tasks stay fast.",
+  "description": "An AI marketing team for Claude: strategist, SEO & AI visibility, writer and designer. 16 skills, a quick start that takes under a minute (/marketing-team:start <url>), and small shared files instead of long prompts, so tasks stay fast.",
   "author": {
     "name": "Viktar"
   },
