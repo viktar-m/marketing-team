@@ -5,7 +5,7 @@ description: 'Review any marketing deliverable before it ships - article, page, 
 
 # Brand review
 
-Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md`, `marketing/context.md`, the strategy files that apply to the deliverable's channel, the brand kit (for visuals), and the brief the deliverable was made from (if any).
+Read `${CLAUDE_PLUGIN_ROOT}/templates/rules.md`, `marketing/context.md`, `marketing/voice-and-rules.md` (if present), the strategy files that apply to the deliverable's channel, the brand kit (for visuals), and the brief the deliverable was made from (if any).
 
 The goal is a decision, not a lecture: can this ship, and if not, exactly what changes?
 
@@ -15,7 +15,7 @@ The goal is a decision, not a lecture: can this ship, and if not, exactly what c
 
 **Strategy rules** — check every rule in the relevant strategy file that applies. Quote the rule when something breaks it.
 
-**Brand voice** — voice, terminology, product-name spelling, heading case, US/UK spelling, banned words. Compare with the brief's "we sound like / we never sound like".
+**Brand voice** — voice, terminology, product-name spelling, heading case, US/UK spelling, banned words. Compare with the brief's "we sound like / we never sound like". Check every line of `voice-and-rules.md`: breaking a rule the user already gave is a **major** issue (they've said it once; they shouldn't have to again).
 
 **Facts and claims** — every product claim traceable to the brief or our own pages; every external fact sourced; no invented stats, quotes, customers or awards; `[VERIFY]` items still open; no claims the brief's red lines forbid; competitor statements fair and accurate; offers and prices match the campaign plan.
 
