@@ -22,7 +22,7 @@ Full detail lives in `brand-brief.md` and `strategy/`. Keep this file under 3 KB
 <One line.> Differentiators: <1>, <2>, <3>.
 
 ## Voice
-<Three words.> We sound like: "<one real sentence>". Never use: <banned words>.
+<Three words.> We sound like: "<one real sentence>". Never use: <banned words>. Rules learned from the user's corrections: `voice-and-rules.md` (read before writing).
 
 ## Red lines
 - <What we never say or do>

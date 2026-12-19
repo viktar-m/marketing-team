@@ -31,7 +31,7 @@ Research follows `${CLAUDE_PLUGIN_ROOT}/templates/research-standards.md` (primar
 
 **Demo script** — the 3 "wow" moments for the audience, click path, what to say, time per section, demo data needed.
 
-**Email and outreach templates** — first touch, follow-up, post-demo, re-engagement; each under 120 words, with personalisation slots `{first_name}`, `{company}`, `{trigger}`.
+**Email and outreach templates** — first touch, follow-up, post-demo, re-engagement; each under 120 words, with personalisation slots `{first_name}`, `{company}`, `{trigger}`. Personal outreach reads like one person writing to another: a real reason to write, no pitch in the first touch, no invented "problems", few follow-ups. Follow the outreach rules in `marketing/voice-and-rules.md` when present; they override these defaults.
 
 **Release briefing** (for launches) — what's new, who cares and why, how to demo it, what to say to existing customers, FAQ, what not to promise, availability and pricing.
 
